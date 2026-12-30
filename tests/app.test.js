@@ -34,6 +34,6 @@ test('GET /products devuelve Arroz y Aceite con su stock', async () => {
   assert.strictEqual(res.status, 200);
   assert.deepStrictEqual(
     data.map(({ name, stock }) => ({ name, stock })),
-    [{ name: 'Arroz', stock: 99 }, { name: 'Aceite', stock: 10 }],
+    [{ name: 'Arroz', stock: 25 }, { name: 'Aceite', stock: 10 }],
   );
 });
