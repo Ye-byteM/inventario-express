@@ -8,7 +8,7 @@ const products = [
 ];
 
 app.get('/', (req, res) => {
-  res.send('Inventario Express en funcionamiento');
+  res.send('Inventario Express v2 - CI/CD OK');
 });
 
 app.get('/health', (req, res) => {
